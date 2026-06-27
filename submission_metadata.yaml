@@ -1,0 +1,60 @@
+# Redrob Hackathon — Submission Metadata
+
+team_name: "zaid-ranker"
+
+primary_contact:
+  name: "Zaid Kakar"
+  email: "kakarzaid786@gmail.com"
+  phone: "+91-9284002734"
+
+team_members:
+  - name: "Zaid Kakar"
+    email: "kakarzaid786@gmail.com"
+    role: "Solo Developer"
+
+github_repo: "https://github.com/Erzaid04/redrob-ranker"
+
+sandbox_link: "https://huggingface.co/spaces/Zaid-04/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Local CPU"
+  cpu_cores: 4
+  ram_gb: 8
+  python_version: "3.12.5"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Claude"
+
+ai_usage_summary: |
+  Used Claude for architecture discussion and code review.
+  All scoring logic, weight decisions, and JD analysis were done by the team.
+  No candidate data was fed to any external LLM during ranking.
+
+methodology_summary: |
+  Multi-signal rule-based scoring engine with 6 components: title fit (35pts),
+  skills match (25pts), experience quality (20pts), behavioral signals (15pts),
+  education (5pts), and location (3pts).
+  
+  Key insight: the JD explicitly warns against keyword matching. We implement
+  a title-first approach where role alignment outweighs skill list length.
+  Behavioral signals (response rate, recency, notice period) serve as critical
+  modifiers — a great-on-paper candidate who is unreachable is penalised.
+  
+  Honeypot detection flags profiles with impossible characteristics (claimed
+  experience >> career history, expert skills with 0 months usage).
+  
+  Runtime: 8 seconds for 100K candidates on CPU-only. No network calls.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
