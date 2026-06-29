@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0002025,1,0.9854,Senior AI Engineer with 5.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 80%)
+CAND_0018499,2,0.9806,Senior Machine Learning Engineer with 7.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 61%)
+CAND_0037566,3,0.9757,Machine Learning Engineer with 6.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 50%)
+CAND_0046525,4,0.9709,Senior Machine Learning Engineer with 6.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 88%)
+CAND_0050454,5,0.9709,AI Engineer with 6.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 77%)
+CAND_0052682,6,0.9709,NLP Engineer with 6.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 88%)
+CAND_0062247,7,0.9709,AI Engineer with 7.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 78%)
+CAND_0076163,8,0.9612,NLP Engineer with 6.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 84%)
+CAND_0079387,9,0.9612,AI Engineer with 6.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 81%)
+CAND_0027691,10,0.9563,NLP Engineer with 6.5 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 68%)
+CAND_0071974,11,0.9563,Senior AI Engineer with 7.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 76%)
+CAND_0075574,12,0.9563,Machine Learning Engineer with 5.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 58%)
+CAND_0078002,13,0.9563,Machine Learning Engineer with 6.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 86%)
+CAND_0098846,14,0.9563,AI Engineer with 7.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 62%)
+CAND_0006418,15,0.9466,Machine Learning Engineer with 5.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 92%)
+CAND_0030031,16,0.9466,AI Engineer with 5.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 94%)
+CAND_0053591,17,0.9417,AI Engineer with 5.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 81%)
+CAND_0055905,18,0.9417,Senior Machine Learning Engineer with 8.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 87%)
+CAND_0099806,19,0.9417,AI Engineer with 4.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 76%)
+CAND_0044222,20,0.9398,"AI Engineer with 7.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Vizag, Andhra Pradesh India location match"
+CAND_0049540,21,0.9373,ML Engineer with 6.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 86%)
+CAND_0020350,22,0.9369,AI Engineer with 5.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 58%)
+CAND_0027801,23,0.9369,"NLP Engineer with 7.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Hyderabad, Telangana India location match. Concern: long notice (120d)"
+CAND_0091909,24,0.9369,"Machine Learning Engineer with 6.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Bangalore, Karnataka India location match"
+CAND_0058688,25,0.9322,AI Engineer with 6.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 74%)
+CAND_0049615,26,0.9320,"ML Engineer with 5.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Indore, Madhya Pradesh India location match"
+CAND_0070398,27,0.9320,"Machine Learning Engineer with 7.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Kochi, Kerala India location match. Concern: long notice (120d)"
+CAND_0081053,28,0.9272,NLP Engineer with 5.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 83%)
+CAND_0066690,29,0.9251,ML Engineer with 4.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 88%)
+CAND_0033445,30,0.9247,ML Engineer with 6.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 94%)
+CAND_0042100,31,0.9223,Machine Learning Engineer with 7.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP)
+CAND_0058575,32,0.9223,"AI Engineer with 5.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Chennai, Tamil Nadu India location match"
+CAND_0074225,33,0.9223,Machine Learning Engineer with 4.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 91%). Concern: long notice (120d)
+CAND_0083879,34,0.9223,Machine Learning Engineer with 7.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); notice period 30d
+CAND_0057563,35,0.9204,"NLP Engineer with 6.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Indore, Madhya Pradesh India location match"
+CAND_0002120,36,0.9186,ML Engineer with 6.5 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 72%)
+CAND_0064326,37,0.9175,Search Engineer with 7.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 94%)
+CAND_0072660,38,0.9175,Machine Learning Engineer with 7.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 53%)
+CAND_0065514,39,0.9159,"ML Engineer with 6.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Pune, Maharashtra India location match"
+CAND_0016659,40,0.9155,ML Engineer with 4.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 89%)
+CAND_0045475,41,0.9149,ML Engineer with 4.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 55%)
+CAND_0008239,42,0.9126,AI Engineer with 4.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 73%)
+CAND_0011687,43,0.9126,Senior NLP Engineer with 7.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 89%)
+CAND_0024620,44,0.9126,AI Engineer with 5.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP)
+CAND_0046064,45,0.9126,Senior NLP Engineer with 8.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 78%)
+CAND_0064904,46,0.9126,"AI Engineer with 4.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Hyderabad, Telangana India location match"
+CAND_0065430,47,0.9126,ML Engineer with 4.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 71%)
+CAND_0090584,48,0.9126,"ML Engineer with 5.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Pune, Maharashtra India location match. Concern: long notice (120d)"
+CAND_0015578,49,0.9107,"AI Engineer with 5.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Delhi, Delhi India location match"
+CAND_0006567,50,0.9093,Senior AI Engineer with 7.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 79%)
+CAND_0032216,51,0.9088,ML Engineer with 6.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 35%)
+CAND_0006557,52,0.9078,"NLP Engineer with 7.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Jaipur, Rajasthan India location match. Concern: long notice (120d)"
+CAND_0060054,53,0.9078,AI Engineer with 6.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); notice period 15d
+CAND_0061655,54,0.9078,Machine Learning Engineer with 4.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 88%)
+CAND_0094056,55,0.9078,"NLP Engineer with 5.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Chennai, Tamil Nadu India location match. Concern: long notice (120d)"
+CAND_0018094,56,0.9064,"ML Engineer with 5.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Bangalore, Karnataka India location match"
+CAND_0092255,57,0.9038,ML Engineer with 5.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 38%)
+CAND_0051630,58,0.9029,"Machine Learning Engineer with 6.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Kolkata, West Bengal India location match"
+CAND_0065195,59,0.9029,Search Engineer with 5.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 80%)
+CAND_0081846,60,0.9029,Lead AI Engineer with 6.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 73%)
+CAND_0015057,61,0.9002,ML Engineer with 4.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 85%)
+CAND_0013393,62,0.8988,"ML Engineer with 5.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Bangalore, Karnataka India location match"
+CAND_0082489,63,0.8984,"ML Engineer with 5.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Noida, Uttar Pradesh India location match"
+CAND_0015582,64,0.8981,"ML Engineer with 4.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Trivandrum, Kerala India location match. Concern: long notice (120d)"
+CAND_0096172,65,0.8981,"NLP Engineer with 5.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Chennai, Tamil Nadu India location match"
+CAND_0004402,66,0.8932,AI Research Engineer with 6.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 83%)
+CAND_0009024,67,0.8932,Search Engineer with 5.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 46%)
+CAND_0079284,68,0.8932,Machine Learning Engineer with 4.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); notice period 30d
+CAND_0087630,69,0.8913,AI Engineer with 7.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); notice period 30d
+CAND_0040887,70,0.8912,Machine Learning Engineer with 4.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 84%)
+CAND_0007460,71,0.8883,"AI Engineer with 4.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Pune, Maharashtra India location match. Concern: long notice (120d)"
+CAND_0013613,72,0.8883,Machine Learning Engineer with 4.7 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 73%)
+CAND_0032515,73,0.8883,Machine Learning Engineer with 5.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP)
+CAND_0044883,74,0.8883,AI Engineer with 6.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP)
+CAND_0068811,75,0.8864,Applied ML Engineer with 8.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 42%)
+CAND_0028793,76,0.8835,"Search Engineer with 7.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Trivandrum, Kerala India location match. Concern: long notice (120d)"
+CAND_0042506,77,0.8835,Search Engineer with 4.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 48%)
+CAND_0050876,78,0.8835,Applied ML Engineer with 6.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 67%)
+CAND_0070202,79,0.8835,"Machine Learning Engineer with 5.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Jaipur, Rajasthan India location match"
+CAND_0077337,80,0.8835,Staff Machine Learning Engineer with 7.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 95%)
+CAND_0086893,81,0.8835,ML Engineer with 3.9 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 90%)
+CAND_0088025,82,0.8835,Staff Machine Learning Engineer with 8.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 83%)
+CAND_0003791,83,0.8830,ML Engineer with 6.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP)
+CAND_0032807,84,0.8816,"Machine Learning Engineer with 4.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Trivandrum, Kerala India location match"
+CAND_0098217,85,0.8802,ML Engineer with 6.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 84%)
+CAND_0057162,86,0.8796,"ML Engineer with 4.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Trivandrum, Kerala India location match"
+CAND_0020708,87,0.8786,Search Engineer with 4.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 84%)
+CAND_0059017,88,0.8786,AI Research Engineer with 6.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 75%)
+CAND_0075249,89,0.8786,Applied ML Engineer with 6.2 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 82%)
+CAND_0087494,90,0.8786,ML Engineer with 3.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 41%)
+CAND_0096142,91,0.8786,Applied ML Engineer with 5.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 84%). Concern: long notice (120d)
+CAND_0090155,92,0.8785,ML Engineer with 5.8 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 64%)
+CAND_0075439,93,0.8777,Machine Learning Engineer with 4.3 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 56%)
+CAND_0019159,94,0.8773,ML Engineer with 6.1 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP)
+CAND_0004972,95,0.8752,"ML Engineer with 6.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Gurgaon, Haryana India location match"
+CAND_0007411,96,0.8739,Senior Machine Learning Engineer with 8.0 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); notice period 15d
+CAND_0046353,97,0.8738,ML Engineer with 6.4 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 73%). Concern: long notice (120d)
+CAND_0069905,98,0.8738,Applied ML Engineer with 6.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 78%)
+CAND_0076251,99,0.8738,"Search Engineer with 7.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); Bhubaneswar, Odisha India location match"
+CAND_0091534,100,0.8738,AI Engineer with 16.6 yrs; strong AI/ML skill match (embeddings/vector DBs/NLP); high engagement (response rate 84%)

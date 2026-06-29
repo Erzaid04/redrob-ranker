@@ -7,12 +7,9 @@ __pycache__/
 
 *.jsonl
 
-submission*.csv
 [PUB]*
 __pycache__/
 *.pyc
 *.jsonl
-submission*.csv
 .venv/
-validate_submission.py
 .streamlit/
